@@ -1,0 +1,4 @@
+$ uname -m
+aarch64
+$ ./hello
+Hello from a shared library!
